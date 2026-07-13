@@ -102,7 +102,6 @@ A 4-page interactive dashboard built on the cleaned dataset:
 5. **Monitor frequent business travelers** for signs of burnout, given their elevated attrition risk.
 
 ## Project Structure
-## 📁 Project Structure
 
 ```text
 employee-attrition-analytics/
@@ -118,6 +117,7 @@ employee-attrition-analytics/
 │   └── dashboard_export.pdf              # Dashboard export (PDF)
 │
 └── README.md                             # Project documentation
+```
 
 ## A Note on Interpretation
 
