@@ -102,15 +102,22 @@ A 4-page interactive dashboard built on the cleaned dataset:
 5. **Monitor frequent business travelers** for signs of burnout, given their elevated attrition risk.
 
 ## Project Structure
+## 📁 Project Structure
+
+```text
 employee-attrition-analytics/
+│
 ├── data/
-│   └── hr_attrition_cleaned.csv
+│   └── hr_attrition_cleaned.csv          # Cleaned dataset used for analysis and Power BI
+│
 ├── notebooks/
-│   └── attrition_analysis.ipynb
+│   └── attrition_analysis.ipynb          # Python notebook (EDA, statistical analysis, ML)
+│
 ├── powerbi/
-│   ├── hr_attrition_dashboard.pbix
-│   └── dashboard_export.pdf
-└── README.md
+│   ├── hr_attrition_dashboard.pbix       # Power BI dashboard
+│   └── dashboard_export.pdf              # Dashboard export (PDF)
+│
+└── README.md                             # Project documentation
 
 ## A Note on Interpretation
 
